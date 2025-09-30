@@ -2,7 +2,7 @@ import { io, type Socket } from "socket.io-client";
 
 export default class Environment {
    private URL = Object.freeze({
-      PRODUCTION: "https://api-6nsy.onrender.com/api/v1",
+      PRODUCTION: "https://api-lytc.onrender.com/api/v1",
       DEVELOPMENT: "http://192.168.1.64:4000/api/v1",
    });
 
