@@ -2,7 +2,7 @@ import { Navigate, Route, Routes } from "react-router";
 import UserLayout from "./user.layout";
 import OverviewPage from "./overview/overview";
 import NotFoundPage from "../404/page";
-import NotificationPage from "../(notification)/notification.page";
+import NotificationPage from "../(notification)/notifications/notifications.page";
 import SettingsPage from "./settings/setting";
 import ProfilePage from "../profile/page";
 
